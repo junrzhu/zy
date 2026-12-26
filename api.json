@@ -2,12 +2,27 @@
     "spider": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;05afb7d57a02a8ec628a09f2dfb92c98",
     "wallpaper": "https://xn--11x805d.xn--4kq62z5rby2qupq9ub.xyz/",
     "warningText": "仅作学习交流测试使用，配置或下载后请于24小时之内删除",
-    "lives": [
-        {
-            "name": "钵钵鸡(四网通用)",
+    "lives":[
+      {
+            "name": "移动直播",
             "type": 0,
-            "url": "切换成你自己的地址",
-            "playerType": 1
+            "url": "https://gitee.com/zhujrong/zy/raw/master/ipv6.json",
+            "epg": "https://epg.112114.xyz/?ch={name}&date={date}"
+        },
+       
+
+           {
+            "name": "电信直播",
+            "type": 0,
+            "url": "https://gitee.com/zhujrong/zy/raw/master/lives/dxzb0825.txt",
+            "epg": "https://epg.v1.mk/json?ch={name}&date={date}"
+        },
+
+        {
+            "name": "江苏移动",
+            "type": 0,
+            "url": "https://gitee.com/zhujrong/zy/raw/master/lives/ydds.json",
+            "epg": "https://epg.112114.xyz/?ch={name}&date={date}"
         }
     ],
     "sites": [
